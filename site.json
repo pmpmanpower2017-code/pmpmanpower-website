@@ -3,14 +3,37 @@
  "company": "P.M. Professional Manpower Co., Ltd.",
  "companyKm": "ក្រុមហ៊ុន ភី.អិម. ប្រឹហ្វេសិនណល មេនផៅវ័រ ឯ.ក",
  "address": "No. E14, Betong Rd., Chamkar Ovloek Village, Sangkat Kakab 2, Khan Por Senchey, Phnom Penh, Cambodia",
- "phonesKh": ["+855 78 789 055", "+855 15 533 722", "+855 11 533 722"],
- "phonesTh": ["+66 92 078 7777"],
- "phonesPassport": ["+855 98 401 304", "+855 95 401 304", "+855 60 401 304"],
+ "phonesKh": [
+  "+855 78 789 055",
+  "+855 15 533 722",
+  "+855 11 533 722"
+ ],
+ "phonesTh": [
+  "+66 92 078 7777"
+ ],
+ "phonesPassport": [
+  "+855 98 401 304",
+  "+855 95 401 304",
+  "+855 60 401 304"
+ ],
+ "email": "pmpmanpower2017@gmail.com",
  "line": "@aveyvait",
  "telegram": "PMTELEGRAM002",
  "markets": {
-  "malaysia": { "publish": true, "licence": "Prakas No. 286/25", "validUntil": "2030-11-28" },
-  "thailand": { "publish": false, "licence": "", "validUntil": "" },
-  "japan": { "publish": false, "licence": "", "validUntil": "" }
+  "malaysia": {
+   "publish": true,
+   "licence": "Prakas No. 286/25",
+   "validUntil": "2030-11-28"
+  },
+  "thailand": {
+   "publish": false,
+   "licence": "",
+   "validUntil": ""
+  },
+  "japan": {
+   "publish": false,
+   "licence": "",
+   "validUntil": ""
+  }
  }
 }

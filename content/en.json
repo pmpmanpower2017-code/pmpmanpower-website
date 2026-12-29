@@ -52,12 +52,13 @@
  "more": "Read more",
  "desc": "Licensed Cambodian recruitment agency supplying workers to Malaysian employers.",
  "a0": "A Cambodian recruitment company, established in 2016",
- "a1": "P.M. Professional Manpower Co., Ltd. is a Cambodian-owned recruitment company based in Phnom Penh.",
+ "a1": "P.M. Professional Manpower Co., Ltd. is a recruitment company registered in Cambodia, with its office in Phnom Penh. We serve employers, licensed agencies and workers.",
  "a2": "What we do",
  "a3": [
   "Recruitment and selection for employers abroad",
   "Language and cultural training",
   "Visa, passport and work documents",
+  "Travel document (TD) replacement for Cambodian workers in Thailand",
   "Support for workers after arrival"
  ],
  "a4": "Our licence",
@@ -86,11 +87,60 @@
   "You collect the passport and travel back"
  ],
  "mk": {
-  "malaysia": { "n": "Malaysia", "t": "Recruitment for Malaysia" },
-  "thailand": { "n": "Thailand", "t": "Recruitment for Thailand" },
-  "japan": { "n": "Japan", "t": "Recruitment for Japan" }
+  "malaysia": {
+   "n": "Malaysia",
+   "t": "Recruitment for Malaysia"
+  },
+  "thailand": {
+   "n": "Thailand",
+   "t": "Recruitment for Thailand"
+  },
+  "japan": {
+   "n": "Japan",
+   "t": "Recruitment for Japan"
+  }
  },
  "mt": "Countries",
  "ml": "We recruit Cambodian workers for licensed placement in this country.",
- "nf": "Page not found"
+ "nf": "Page not found",
+ "n5": "Services",
+ "sv0": "Our services",
+ "sv1": "Who we work with: employers abroad, licensed recruitment agencies in Thailand and Malaysia, and Cambodian workers.",
+ "sv": [
+  [
+   "Recruitment for Malaysia",
+   "Workers for manufacturing, plantation, agriculture, construction and services, recruited to your Demand Order under our Malaysia licence.",
+   "employers"
+  ],
+  [
+   "Travel document (TD) replacement for workers in Thailand",
+   "Cambodian workers in Thailand get a new TD book without travelling home. We file in Cambodia and send the new book to Thailand.",
+   "td"
+  ],
+  [
+   "Passport service in Phnom Penh",
+   "For Cambodians working in Thailand whose passport has expired or is about to.",
+   "passport"
+  ]
+ ],
+ "n6": "TD replacement",
+ "t0": "New TD book without travelling to Cambodia",
+ "t1": "For Cambodian workers in Thailand. Their employer or agency sends us copies of the documents, we file the application in Cambodia, and we send the new book to Thailand.",
+ "t2": "Who can use it",
+ "t": [
+  "The worker's Thai work permit and visa have not expired",
+  "An expired TD book is accepted",
+  "The employer or the agency places the order and pays. The worker pays nothing"
+ ],
+ "t3": "What to send us (copies or photos)",
+ "tdoc": [
+  "The TD book's photo page, even if expired",
+  "Work permit and the latest visa stamp page",
+  "A clear front-facing photo on a white background",
+  "From the employer or agency: company documents or ID, address and phone number"
+ ],
+ "t4": "After the book is issued",
+ "tafter": "We send the new book to the employer or agency who ordered it, who hands it to the worker. No one else may keep the worker's book.",
+ "mkd": "Malaysia desk",
+ "em": "Email"
 }
