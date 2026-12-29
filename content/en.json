@@ -142,5 +142,42 @@
  "t4": "After the book is issued",
  "tafter": "We send the new book to the employer or agency who ordered it, who hands it to the worker. No one else may keep the worker's book.",
  "mkd": "Malaysia desk",
- "em": "Email"
+ "em": "Email",
+ "n7": "Ethical recruitment",
+ "n8": "Check our licence",
+ "x0": "How we recruit",
+ "x1": "Our rules for every worker we recruit and every employer we work with.",
+ "x": [
+  [
+   "We work only under our licence",
+   "We recruit only for the countries our licence from Cambodia's Ministry of Labour and Vocational Training covers. Our licence numbers are on this website."
+  ],
+  [
+   "Who pays is written down first",
+   "For jobs where the employer pays, the worker pays nothing: we collect the cost from the employer or partner. For other jobs, the worker pays only the costs Cambodian law allows. We tell the worker every cost in writing in Khmer before signing, and give a receipt for every payment."
+  ],
+  [
+   "Workers keep their own passport",
+   "Workers keep their own passport and documents. No one from our company holds them."
+  ],
+  [
+   "The contract is in Khmer",
+   "Workers get the contract in Khmer, and we explain it before they sign."
+  ],
+  [
+   "Anyone can raise a problem",
+   "Workers, families and employers can contact us at any time. You can also call the Ministry of Labour hotline 1286 or 1297."
+  ]
+ ],
+ "x2": "If anyone asks you for money in our name without a receipt, tell us right away.",
+ "v0": "Check that we are a licensed agency",
+ "v1": "Before you pay anyone or hand over documents, check that the agency is licensed.",
+ "v2": "Our registration",
+ "v3": "How to check",
+ "v": [
+  "Cambodia's Ministry of Labour publishes the list of licensed recruitment agencies. An agency that is not on the list is not legal.",
+  "Call the Ministry of Labour hotline 1286 or 1297 to check an agency or to report an illegal one.",
+  "Our official contact channels are only the ones on this website."
+ ],
+ "v4": "Ministry of Labour registration"
 }

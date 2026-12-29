@@ -31,11 +31,13 @@ const P={
  workers:t=>[t.n2,head(t.w0,t.w0b)+band('work',`<ul>${[1,2,3].map(i=>`<li><h3>${t['w'+i]}</h3><p>${t['w'+i+'b']}</p></li>`).join('')}</ul>`)+list(t.j0,t.j)+contact(t)],
  services:t=>[t.n5,head(t.sv0,t.sv1)+svc(t,false)+contact(t)],
  td:t=>[t.n6,head(t.t0,t.t1)+band('',`<div class="two"><div><h2>${t.t2}</h2><ul class="list">${li(t.t)}</ul></div><div><h2>${t.t3}</h2><ul class="list">${li(t.tdoc)}</ul></div></div>`)+band('',`<h2>${t.t4}</h2><p>${t.tafter}</p>`)+contact(t)],
+ ethics:t=>[t.n7,head(t.x0,t.x1)+band('steps',`<ol>${t.x.map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol>`)+band('',`<p><b>${t.x2}</b></p><a class="more" href="verify.html">${t.n8}</a>`)+contact(t)],
+ verify:(t,l)=>[t.n8,head(t.v0,t.v1)+band('',`<div class="two"><div><h2>${t.v2}</h2><dl><div><dt>${t.v4}</dt><dd>No. 072/17</dd></div>${markets.map(k=>`<div><dt>${t.a4}: ${t.mk[k].n}</dt><dd>${S.markets[k].licence} · ${t.g3} ${date(S.markets[k].validUntil,l)}</dd></div>`).join('')}<div><dt>${t.g5}</dt><dd>${t.g6}</dd></div></dl></div><div><h2>${t.v3}</h2><ul class="list">${li(t.v)}</ul></div></div>`)+contact(t)],
  passport:t=>[t.n3,head(t.d0,t.d1)+list(t.p0,t.p)+band('',ptel(t))],
  contact:t=>[t.n4,contact(t,'h1')]
 };
 for(const k of markets)P[k]=(t,l)=>[t.mk[k].n,head(t.mk[k].t,t.ml)+lic(t,l,k)+band('',`<div class="two"><h2>${t.e1}</h2>${inds(t)}</div>`)+steps(t)+(k=='malaysia'?band('',desk(t)):'')+contact(t)];
-const page=(l,s)=>{const t=C[l],[title,body]=P[s](t,l),nav=[['about','na'],['services','n5'],['employers','n1'],['workers','n2'],['passport','n3'],['contact','n4']];
+const page=(l,s)=>{const t=C[l],[title,body]=P[s](t,l),nav=[['about','na'],['services','n5'],['ethics','n7'],['employers','n1'],['workers','n2'],['passport','n3'],['contact','n4']];
 return`<!doctype html>
 <html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${title} | P.M. Professional Manpower</title><meta name="description" content="${t.desc}">
@@ -44,7 +46,7 @@ ${langs.map(x=>`<link rel="alternate" hreflang="${x}" href="${S.domain}/${x}/${s
 <link rel="stylesheet" href="../assets/style.css"></head><body>
 <header><div class="in"><a class="logo" href="index.html">P.M. Professional Manpower</a><nav aria-label="Main">${nav.map(([p,k])=>`<a href="${p}.html"${p==s?' aria-current="page"':''}>${t[k]}</a>`).join('')}</nav><div class="lang">${['km','th','en'].map(x=>`<a lang="${x}" href="../${x}/${s}.html"${x==l?' aria-current="true"':''}>${label[x]}</a>`).join('')}</div></div></header>
 <main>${body}</main>
-<footer class="band"><div class="in foot"><div><p>${S.company}</p><p lang="km">${S.companyKm}</p><p>${t.f1} 00022229</p></div><div><p>${t.mt}</p><ul>${markets.map(k=>`<li><a href="${k}.html">${t.mk[k].n}</a></li>`).join('')}</ul></div></div></footer>
+<footer class="band"><div class="in foot"><div><p>${S.company}</p><p lang="km">${S.companyKm}</p><p>${t.f1} 00022229</p><p><a href="verify.html">${t.n8}</a></p></div><div><p>${t.mt}</p><ul>${markets.map(k=>`<li><a href="${k}.html">${t.mk[k].n}</a></li>`).join('')}</ul></div></div></footer>
 </body></html>`};
 const put=(f,c)=>{const u=new URL(f,out);fs.mkdirSync(new URL('.',u),{recursive:true});fs.writeFileSync(u,c)};
 fs.rmSync(out,{recursive:true,force:true});
