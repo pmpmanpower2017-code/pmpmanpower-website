@@ -33,6 +33,7 @@ const P={
  td:t=>[t.n6,head(t.t0,t.t1)+band('',`<div class="two"><div><h2>${t.t2}</h2><ul class="list">${li(t.t)}</ul></div><div><h2>${t.t3}</h2><ul class="list">${li(t.tdoc)}</ul></div></div>`)+band('',`<h2>${t.t4}</h2><p>${t.tafter}</p>`)+contact(t)],
  ethics:t=>[t.n7,head(t.x0,t.x1)+band('steps',`<ol>${t.x.map(([h,p])=>`<li><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol>`)+band('',`<p><b>${t.x2}</b></p><a class="more" href="verify.html">${t.n8}</a>`)+contact(t)],
  verify:(t,l)=>[t.n8,head(t.v0,t.v1)+band('',`<div class="two"><div><h2>${t.v2}</h2><dl><div><dt>${t.v4}</dt><dd>No. 072/17</dd></div>${markets.map(k=>`<div><dt>${t.a4}: ${t.mk[k].n}</dt><dd>${S.markets[k].licence} · ${t.g3} ${date(S.markets[k].validUntil,l)}</dd></div>`).join('')}<div><dt>${t.g5}</dt><dd>${t.g6}</dd></div></dl></div><div><h2>${t.v3}</h2><ul class="list">${li(t.v)}</ul></div></div>`)+contact(t)],
+ faq:t=>[t.n9,head(t.q9,t.q9b)+[['qe','fe'],['qw','fw']].map(([h,k])=>band('',`<h2>${t[h]}</h2>${t[k].map(([q,a])=>`<details style="margin-top:14px"><summary style="font-weight:600;cursor:pointer">${q}</summary><p style="margin-top:8px">${a}</p></details>`).join('')}`)).join('')+contact(t)],
  passport:t=>[t.n3,head(t.d0,t.d1)+list(t.p0,t.p)+band('',ptel(t))],
  contact:t=>[t.n4,contact(t,'h1')]
 };
@@ -46,7 +47,7 @@ ${langs.map(x=>`<link rel="alternate" hreflang="${x}" href="${S.domain}/${x}/${s
 <link rel="stylesheet" href="../assets/style.css"></head><body>
 <header><div class="in"><a class="logo" href="index.html">P.M. Professional Manpower</a><nav aria-label="Main">${nav.map(([p,k])=>`<a href="${p}.html"${p==s?' aria-current="page"':''}>${t[k]}</a>`).join('')}</nav><div class="lang">${['km','th','en'].map(x=>`<a lang="${x}" href="../${x}/${s}.html"${x==l?' aria-current="true"':''}>${label[x]}</a>`).join('')}</div></div></header>
 <main>${body}</main>
-<footer class="band"><div class="in foot"><div><p>${S.company}</p><p lang="km">${S.companyKm}</p><p>${t.f1} 00022229</p><p><a href="verify.html">${t.n8}</a></p></div><div><p>${t.mt}</p><ul>${markets.map(k=>`<li><a href="${k}.html">${t.mk[k].n}</a></li>`).join('')}</ul></div></div></footer>
+<footer class="band"><div class="in foot"><div><p>${S.company}</p><p lang="km">${S.companyKm}</p><p>${t.f1} 00022229</p><p><a href="verify.html">${t.n8}</a> · <a href="faq.html">${t.n9}</a></p></div><div><p>${t.mt}</p><ul>${markets.map(k=>`<li><a href="${k}.html">${t.mk[k].n}</a></li>`).join('')}</ul></div></div></footer>
 </body></html>`};
 const put=(f,c)=>{const u=new URL(f,out);fs.mkdirSync(new URL('.',u),{recursive:true});fs.writeFileSync(u,c)};
 fs.rmSync(out,{recursive:true,force:true});
