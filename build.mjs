@@ -1,0 +1,55 @@
+// Builds the static site into public/. No packages needed: node build.mjs
+import fs from 'node:fs';
+const read=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
+const S=JSON.parse(read('site.json')),langs=['en','th','km'],label={en:'EN',th:'ไทย',km:'ខ្មែរ'};
+const C=Object.fromEntries(langs.map(l=>[l,JSON.parse(read(`content/${l}.json`))]));
+const css=read('assets/style.css'),hero=read('assets/hero.svg.html');
+const out=new URL(process.argv[2]?process.argv[2]+'/':'public/',import.meta.url);
+const today=new Date().toISOString().slice(0,10);
+// A country page is only built with publish:true, a licence number and an unexpired date.
+const markets=Object.keys(S.markets).filter(k=>{const m=S.markets[k];if(!m.publish)return false;
+ if(!m.licence||!(m.validUntil>=today)){console.warn(`SKIPPED ${k}: licence missing or expired`);return false}return true});
+const date=(d,l)=>new Intl.DateTimeFormat({en:'en-GB',th:'th-TH-u-ca-gregory',km:'km-KH-u-nu-khmr'}[l],{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(d));
+const band=(c,h,id='')=>`<section class="${c} band"${id&&` id="${id}"`}><div class="in">${h}</div></section>`;
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+const tel=a=>a.map(p=>`<a href="tel:${p.replace(/ /g,'')}">${p}</a>`).join('');
+const head=(h,p)=>band('head',`<h1>${h}</h1><p>${p}</p>`);
+const more=(t,p)=>`<a class="more" href="${p}.html">${t.more}</a>`;
+const lic=(t,l,k='malaysia')=>{const m=S.markets[k];return band('lic',`<dl><div><dt>${t.g1}</dt><dd>No. 072/17</dd></div>${markets.includes(k)?`<div><dt>${t.a4}: ${t.mk[k].n}</dt><dd>${m.licence}</dd></div><div><dt>${t.g3}</dt><dd>${date(m.validUntil,l)}</dd></div>`:''}<div><dt>${t.g5}</dt><dd>${t.g6}</dd></div></dl>`)};
+const inds=t=>`<ul class="ind">${[1,2,3,4,5].map(i=>`<li><b>${t['i'+i]}</b>${t['i'+i+'b']?`<span>${t['i'+i+'b']}</span>`:''}</li>`).join('')}</ul>`;
+const steps=t=>band('steps',`<h2>${t.s0}</h2><ol>${[1,2,3,4,5].map(i=>`<li><h3>${t['s'+i]}</h3><p>${t['s'+i+'b']}</p></li>`).join('')}</ol>`);
+const list=(h,a)=>band('steps',`<h2>${h}</h2><ol>${a.map(x=>`<li><p>${x}</p></li>`).join('')}</ol>`);
+const promise=(t,link='')=>band('work',`<div class="two"><div><h2>${t.w0}</h2><p>${t.w0b}</p>${link}</div><ul>${[1,2,3].map(i=>`<li><h3>${t['w'+i]}</h3><p>${t['w'+i+'b']}</p></li>`).join('')}</ul></div>`);
+const ptel=t=>`<div class="tel"><h3>${t.d2}</h3>${tel(S.phonesPassport)}<p>Telegram: <a style="display:inline;font-size:inherit" href="https://t.me/${S.telegram}">@${S.telegram}</a></p></div>`;
+const contact=(t,h='h2')=>band('contact',`<div class="two"><div><${h}>${t.k0}</${h}><p style="margin-top:14px">${t.k1}</p><p style="margin-top:22px">${S.address}</p></div><div class="tel"><h3>${t.k2}</h3>${tel(S.phonesKh)}<h3 style="margin-top:18px">${t.k3}</h3>${tel(S.phonesTh)}<p>LINE: ${S.line}</p></div></div>`);
+const P={
+ index:(t,l)=>[t.h1,`<section class="hero"><div class="band"><div class="in"><h1>${t.h1}</h1><p>${t.lead}</p><div class="cta"><a class="btn" href="employers.html">${t.c1}</a><a class="btn alt" href="workers.html">${t.c2}</a></div></div></div>${hero}</section>`+lic(t,l)+band('',`<div class="two"><div><h2>${t.e1}</h2><p>${t.e2}</p>${more(t,'employers')}</div>${inds(t)}</div>`)+steps(t)+promise(t,more(t,'workers'))+band('',`<div class="two"><div><h2>${t.d0}</h2><p>${t.d1}</p>${more(t,'passport')}</div>${ptel(t)}</div>`)+contact(t)],
+ about:(t,l)=>[t.na,head(t.a0,t.a1)+lic(t,l)+band('',`<div class="two"><h2>${t.a2}</h2><ul class="list">${li(t.a3)}</ul></div>`)+contact(t)],
+ employers:t=>[t.n1,head(t.e1,t.e2)+band('',`<div class="two"><div><h2>${t.q0}</h2><ul class="list">${li(t.q)}</ul></div>${inds(t)}</div>`)+steps(t)+contact(t)],
+ workers:t=>[t.n2,head(t.w0,t.w0b)+band('work',`<ul>${[1,2,3].map(i=>`<li><h3>${t['w'+i]}</h3><p>${t['w'+i+'b']}</p></li>`).join('')}</ul>`)+list(t.j0,t.j)+contact(t)],
+ passport:t=>[t.n3,head(t.d0,t.d1)+list(t.p0,t.p)+band('',ptel(t))],
+ contact:t=>[t.n4,contact(t,'h1')]
+};
+for(const k of markets)P[k]=(t,l)=>[t.mk[k].n,head(t.mk[k].t,t.ml)+lic(t,l,k)+band('',`<div class="two"><h2>${t.e1}</h2>${inds(t)}</div>`)+steps(t)+contact(t)];
+const page=(l,s)=>{const t=C[l],[title,body]=P[s](t,l),nav=[['about','na'],['employers','n1'],['workers','n2'],['passport','n3'],['contact','n4']];
+return`<!doctype html>
+<html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${title} | P.M. Professional Manpower</title><meta name="description" content="${t.desc}">
+${langs.map(x=>`<link rel="alternate" hreflang="${x}" href="${S.domain}/${x}/${s}.html">`).join('')}
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css"></head><body>
+<header><div class="in"><a class="logo" href="index.html">P.M. Professional Manpower</a><nav aria-label="Main">${nav.map(([p,k])=>`<a href="${p}.html"${p==s?' aria-current="page"':''}>${t[k]}</a>`).join('')}</nav><div class="lang">${['km','th','en'].map(x=>`<a lang="${x}" href="../${x}/${s}.html"${x==l?' aria-current="true"':''}>${label[x]}</a>`).join('')}</div></div></header>
+<main>${body}</main>
+<footer class="band"><div class="in foot"><div><p>${S.company}</p><p lang="km">${S.companyKm}</p><p>${t.f1} 00022229</p></div><div><p>${t.mt}</p><ul>${markets.map(k=>`<li><a href="${k}.html">${t.mk[k].n}</a></li>`).join('')}</ul></div></div></footer>
+</body></html>`};
+const put=(f,c)=>{const u=new URL(f,out);fs.mkdirSync(new URL('.',u),{recursive:true});fs.writeFileSync(u,c)};
+fs.rmSync(out,{recursive:true,force:true});
+for(const l of langs)for(const s in P)put(`${l}/${s}.html`,page(l,s));
+put('assets/style.css',css);
+const go=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>P.M. Professional Manpower</title>`;
+const links=langs.map(l=>`<p><a href="/${l}/index.html">${label[l]}</a></p>`).join('');
+put('index.html',go+`<script>{const n=(navigator.language||'en').slice(0,2);location.replace((['th','km'].includes(n)?n:'en')+'/index.html')}</script>${links}</html>`);
+put('404.html',go+`<h1>${C.en.nf}</h1>${links}</html>`);
+put('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${langs.flatMap(l=>Object.keys(P).map(s=>`<url><loc>${S.domain}/${l}/${s}.html</loc></url>`)).join('')}</urlset>`);
+put('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${S.domain}/sitemap.xml\n`);
+console.log(`${Object.keys(P).length} pages x ${langs.length} languages; countries: ${markets}`);
