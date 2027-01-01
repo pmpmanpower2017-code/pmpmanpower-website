@@ -11,9 +11,9 @@ var gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl)
 function sh(t,src){var o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return o}
 var N=24,p=gl.createProgram();
 gl.attachShader(p,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;v.y=1.-v.y;gl_Position=vec4(a,0,1);}'));
-gl.attachShader(p,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec2 v;uniform sampler2D T;uniform vec2 R,I;uniform float t;uniform vec3 D['+N+'];'+
+gl.attachShader(p,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec2 v;uniform sampler2D T;uniform vec2 R,I,P;uniform float t;uniform vec3 D['+N+'];'+
 'void main(){vec2 q=v*R;vec2 off=vec2(0);float lt=0.;for(int k=0;k<'+N+';k++){vec3 d=D[k];float age=t-d.z;if(age<0.||age>4.5)continue;vec2 dv=q-d.xy;float r=length(dv);float front=age*200.;float w=exp(-pow((r-front)/70.,2.))*exp(-age*.75);float h=sin((r-front)*.06)*w;off+=normalize(dv+1e-4)*h*9.;lt+=h;}'+
-'vec2 uv=(q+off)/R;float ra=R.x/R.y,ia=I.x/I.y;vec2 s=ra>ia?vec2(1.,ia/ra):vec2(ra/ia,1.);vec2 o=ra>ia?vec2(0.,0.):vec2((1.-s.x)*.7,0.);'+
+'vec2 uv=(q+off)/R;float ra=R.x/R.y,ia=I.x/I.y;vec2 s=ra>ia?vec2(1.,ia/ra):vec2(ra/ia,1.);vec2 o=ra>ia?vec2(0.,(1.-s.y)*P.y):vec2((1.-s.x)*P.x,0.);'+
 'vec4 c=texture2D(T,clamp(uv*s+o,0.,1.));c.rgb+=lt*.10;gl_FragColor=c;}'));
 gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))return;gl.useProgram(p);
 var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
@@ -24,7 +24,7 @@ function start(){var tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.p
 ['TEXTURE_MIN_FILTER','TEXTURE_MAG_FILTER'].forEach(function(k){gl.texParameteri(gl.TEXTURE_2D,gl[k],gl.LINEAR)});
 ['TEXTURE_WRAP_S','TEXTURE_WRAP_T'].forEach(function(k){gl.texParameteri(gl.TEXTURE_2D,gl[k],gl.CLAMP_TO_EDGE)});
 try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img)}catch(e){return}
-gl.uniform2f(uI,img.naturalWidth,img.naturalHeight);img.parentNode.appendChild(cv);size();
+gl.uniform2f(uI,img.naturalWidth,img.naturalHeight);var op=getComputedStyle(img).objectPosition.split(' ').map(function(v){return parseFloat(v)/100});gl.uniform2f(gl.getUniformLocation(p,'P'),op[0],op[1]);img.parentNode.appendChild(cv);size();
 addEventListener('resize',size);s.addEventListener('mousemove',mv);
 new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(s);draw()}
 function size(){var r=s.querySelector('.hbg').getBoundingClientRect(),k=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*k;cv.height=r.height*k;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,r.width,r.height);cv.dataset.k=k}
