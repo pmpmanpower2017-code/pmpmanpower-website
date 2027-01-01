@@ -5,6 +5,7 @@ var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var it=s.querySelectorAll('.hsl>*'),i=0;
 if(it.length>1&&!red)setInterval(function(){it[i].classList.remove('on');it[i].setAttribute('aria-hidden','true');i=(i+1)%it.length;it[i].classList.add('on');it[i].removeAttribute('aria-hidden')},4000);
 // water ripple: desktop with a mouse only
+var rs=s.querySelector('.routes');if(red&&rs&&rs.pauseAnimations)rs.pauseAnimations();
 if(red||!matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1024px)').matches)return;
 var img=s.querySelector('.hbg img'),cv=document.createElement('canvas');
 var gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl)return;
@@ -27,8 +28,8 @@ try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img)}catch(e)
 gl.uniform2f(uI,img.naturalWidth,img.naturalHeight);var op=getComputedStyle(img).objectPosition.split(' ').map(function(v){return parseFloat(v)/100});gl.uniform2f(gl.getUniformLocation(p,'P'),op[0],op[1]);img.parentNode.appendChild(cv);size();
 addEventListener('resize',size);s.addEventListener('mousemove',mv);
 new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(s);draw()}
-function size(){var r=s.querySelector('.hbg').getBoundingClientRect(),k=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*k;cv.height=r.height*k;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,r.width,r.height);cv.dataset.k=k}
-function mv(e){var r=s.querySelector('.hbg').getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,n=performance.now();
+function size(){var r=img.parentNode.getBoundingClientRect(),k=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*k;cv.height=r.height*k;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(uR,r.width,r.height);cv.dataset.k=k}
+function mv(e){var r=img.parentNode.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,n=performance.now();
 if(n-last<160&&Math.hypot(x-lx,y-ly)<90)return;last=n;lx=x;ly=y;drops[di*3]=x;drops[di*3+1]=y;drops[di*3+2]=(n-t0)/1000;di=(di+1)%N;cv.classList.add('on');if(!run)draw()}
 function draw(){var t=(performance.now()-t0)/1000,alive=false;for(var k=0;k<N;k++)if(t-drops[k*3+2]<4.5)alive=true;
 if(!alive||!vis){run=false;cv.classList.remove('on');return}run=true;gl.uniform1f(uT,t);gl.uniform3fv(uD,drops);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);requestAnimationFrame(draw)}
