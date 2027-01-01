@@ -64,8 +64,8 @@ nav [aria-current]{box-shadow:inset 0 -3px var(--yel)}
 .gsteps li:before{content:counter(g);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:#1A237E;color:#FDD835;font-weight:700;display:grid;place-items:center}
 @media(max-width:860px){.hgrid{grid-template-columns:1fr;gap:28px}}
 .hx{position:relative;overflow:hidden;color:#fff;min-height:clamp(520px,82vh,760px);display:flex;align-items:center;background:#0d1450}
-.hbg{position:absolute;inset:0;animation:kb 24s ease-in-out infinite alternate;transform-origin:70% 40%}
-.hbg img,.hbg canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 30%;display:block}
+.hbg{position:absolute;inset:0;animation:kb 24s ease-in-out infinite alternate;transform-origin:70% 0%}
+.hbg img,.hbg canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 0%;display:block}
 .hbg canvas{opacity:0;transition:opacity .25s}.hbg canvas.on{opacity:1}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
 .hsh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,16,70,.92) 0%,rgba(13,20,80,.78) 38%,rgba(13,20,80,.15) 68%,rgba(0,0,0,0) 100%);pointer-events:none}
@@ -77,5 +77,5 @@ nav [aria-current]{box-shadow:inset 0 -3px var(--yel)}
 .hsl>span{grid-area:1/1;opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .hsl>span.on{opacity:1;transform:none}
 .hxt p{font-size:1.12rem;opacity:.93;max-width:540px}
-@media(max-width:860px){.hx{min-height:620px;align-items:flex-end}.hsh{background:linear-gradient(0deg,rgba(10,16,70,.95) 0%,rgba(13,20,80,.82) 45%,rgba(13,20,80,.15) 75%,transparent 100%)}.hxin{padding:220px 20px 40px}.hbg img,.hbg canvas{object-position:78% 20%}}
+@media(max-width:860px){.hx{min-height:620px;align-items:flex-end}.hsh{background:linear-gradient(0deg,rgba(10,16,70,.95) 0%,rgba(13,20,80,.82) 45%,rgba(13,20,80,.15) 75%,transparent 100%)}.hxin{padding:220px 20px 40px}.hbg img,.hbg canvas{object-position:78% 0%}}
 @media(prefers-reduced-motion:reduce){.hbg,.hsh::after{animation:none}.hsl>span{transition:none}}
