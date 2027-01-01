@@ -134,3 +134,23 @@ footer .logo .pm{color:#FDD835}
 footer .logo .pm{font-size:30px}
 @media(prefers-reduced-motion:reduce){.logo .pm::after{animation:none}}
 header .logo img{width:46px!important;height:46px!important}
+.cfab{position:fixed;right:18px;bottom:18px;z-index:99;font-family:inherit}
+.cfab summary{list-style:none;display:flex;align-items:center;gap:8px;height:58px;padding:0 22px 0 18px;border-radius:999px;background:linear-gradient(135deg,#E53935,#FB8C00);color:#fff;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 8px 24px rgba(229,57,53,.45);animation:cpulse 2.6s ease-in-out infinite}
+.cfab summary::-webkit-details-marker{display:none}
+.cfab[open] summary{animation:none;background:#1A237E;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@keyframes cpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.cfab ul{position:absolute;right:0;bottom:70px;margin:0;padding:10px;list-style:none;background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.3);min-width:250px;animation:cin .2s ease-out}
+@keyframes cin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cfab li a{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:12px;color:#161a3a;text-decoration:none}
+.cfab li a:hover{background:#eef0fb}
+.cfab li i{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 12px/1 system-ui,sans-serif;font-style:normal}
+.cfab li b{display:block;font-size:15px}.cfab li small{display:block;font-size:13px;color:#555}
+@media(max-width:520px){.cfab summary span{display:none}.cfab summary{width:58px;padding:0;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.cfab summary{animation:none}}
+.cfab summary{position:relative;animation:none}
+.cfab summary::before,.cfab summary::after{content:"";position:absolute;inset:0;border-radius:inherit;border:3px solid #FDD835;pointer-events:none;animation:cring 2.2s ease-out infinite}
+.cfab summary::after{animation-delay:1.1s}
+.cfab[open] summary::before,.cfab[open] summary::after{display:none}
+@keyframes cring{0%{transform:scale(1);opacity:.95}100%{transform:scale(1.45);opacity:0}}
+@media(prefers-reduced-motion:reduce){.cfab summary::before,.cfab summary::after{animation:none;opacity:0}}
+.cfab summary::after{border-color:#E53935}
