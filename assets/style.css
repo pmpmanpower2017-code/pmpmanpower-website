@@ -155,3 +155,14 @@ header .logo img{width:46px!important;height:46px!important}
 @media(prefers-reduced-motion:reduce){.cfab summary::before,.cfab summary::after{animation:none;opacity:0}}
 .cfab summary::after{border-color:#E53935}
 @media(min-width:861px){.mwrap{transform:translate(-50%,-42%)}}
+/* name back to original single white line */
+.logo .wm{display:inline;flex-direction:row;gap:0;line-height:inherit}
+.logo .pm,footer .logo .pm{display:inline;font-size:inherit;font-weight:inherit;letter-spacing:0;text-shadow:none;overflow:visible;width:auto;color:#fff}
+.logo .pm .p,.logo .pm .m{color:#fff;text-shadow:none}
+.logo .pm::after{display:none}
+.logo .wm small{display:inline;font-size:inherit;font-weight:inherit;letter-spacing:0;color:inherit}
+.logo .wm small::before{content:" "}
+header .logo img{width:36px!important;height:36px!important}
+/* green contact button */
+.cfab summary{background:linear-gradient(135deg,#25D366,#0BA360);box-shadow:0 8px 24px rgba(11,163,96,.45)}
+.cfab summary::before{border-color:#7CFFB2}.cfab summary::after{border-color:#25D366}
