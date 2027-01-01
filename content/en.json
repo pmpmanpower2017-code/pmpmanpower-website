@@ -3,8 +3,8 @@
  "n2": "Workers",
  "n3": "Passport service",
  "n4": "Contact",
- "h1": "Cambodian workers for Malaysian employers",
- "lead": "We are a licensed Cambodian recruitment agency. We select, prepare and send workers, and stay in contact after they arrive.",
+ "h1": "Cambodian workers for employers worldwide",
+ "lead": "We are a licensed Cambodian recruitment agency. We select, prepare and send workers, and stay in contact after they arrive. Licensed for Malaysia today, and ready to prepare projects for employers in other countries.",
  "c1": "Request workers",
  "c2": "I am looking for work",
  "g1": "Registration, Ministry of Labour (MLVT)",
@@ -50,7 +50,7 @@
  "f1": "Ministry of Commerce registration",
  "na": "About us",
  "more": "Read more",
- "desc": "Licensed Cambodian recruitment agency supplying workers to Malaysian employers.",
+ "desc": "Licensed Cambodian recruitment agency supplying workers to employers abroad: Malaysia now, and new countries by approved project.",
  "a0": "A Cambodian recruitment company, established in 2016",
  "a1": "P.M. Professional Manpower Co., Ltd. is a recruitment company registered in Cambodia, with its office in Phnom Penh. We serve employers, licensed agencies and workers.",
  "a2": "What we do",
@@ -230,5 +230,16 @@
  "k4r": "Deputy General Director",
  "vi0": "Our vision",
  "vi1": "To become Cambodia's leading recruitment and overseas employment company, trusted by international government partners and private-sector employers.",
- "map": "View map"
+ "map": "View map",
+ "oh0": "Office hours",
+ "oh1": "Monday to Saturday, 08:00–17:00 (lunch break 12:00–13:00). Closed on Sunday.",
+ "gl0": "Employers in other countries",
+ "gl1": "We are licensed to send workers to Malaysia today. Employers in other countries, such as Europe, can contact us too. We never recruit for a country before the project is approved.",
+ "gls": [
+  "Send us your Job Order: job, headcount, wage and conditions",
+  "We study the project and the destination country's legal requirements",
+  "We submit the project to Cambodia's Ministry of Labour and Vocational Training for approval",
+  "After approval, we recruit, train and send the workers"
+ ],
+ "glc": "Send us your Job Order"
 }
