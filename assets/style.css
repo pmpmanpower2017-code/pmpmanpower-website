@@ -79,3 +79,27 @@ nav [aria-current]{box-shadow:inset 0 -3px var(--yel)}
 .hxt p{font-size:1.12rem;opacity:.93;max-width:540px}
 @media(max-width:860px){.hx{min-height:620px;align-items:flex-end}.hsh{background:linear-gradient(0deg,rgba(10,16,70,.95) 0%,rgba(13,20,80,.82) 45%,rgba(13,20,80,.15) 75%,transparent 100%)}.hxin{padding:220px 20px 40px}.hbg img,.hbg canvas{object-position:78% 0%}}
 @media(prefers-reduced-motion:reduce){.hbg,.hsh::after{animation:none}.hsl>span{transition:none}}
+/* header + footer: match cover */
+header{background:linear-gradient(90deg,#0d1450,#1A237E 55%,#23308f);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+header::after,footer::before{content:"";display:block;height:4px;background:linear-gradient(90deg,#E53935,#FB8C00 50%,#FDD835)}
+header::after{position:absolute;left:0;right:0;bottom:-4px}
+header .in{flex-wrap:nowrap;gap:0 18px}
+.logo{display:flex;align-items:center;gap:10px;white-space:nowrap}
+header .logo img{margin-right:0!important}
+nav{gap:2px;margin-left:auto}
+nav a{font-size:15px;padding:8px 10px;border-radius:8px;white-space:nowrap;color:#fff}
+nav a:hover{background:rgba(255,255,255,.1);text-decoration:none}
+nav [aria-current]{box-shadow:none;background:rgba(253,216,53,.16);color:#FDD835}
+.lang{background:rgba(255,255,255,.1);border-radius:999px;padding:3px;gap:2px}
+.lang a{min-width:40px;height:32px;border-radius:999px;font-size:14px}
+@media(max-width:1180px){header .in{flex-wrap:wrap}nav{order:3;width:100%;overflow-x:auto;margin-left:0;padding-bottom:6px}nav a{flex:none}.lang{margin-left:auto}}
+footer{background:linear-gradient(180deg,#111858,#0a0f3d);color:#c9cff5;font-size:15px;padding:0}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;padding:48px 0 36px}
+footer .fbrand .logo{color:#fff;font-size:18px;margin-bottom:10px}
+footer .fbrand .logo img{background:#fff;border-radius:8px;padding:2px}
+footer p{margin:0 0 6px}footer .fh{color:#FDD835;font-weight:700;margin-bottom:12px;letter-spacing:.02em}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:0 0 8px}
+footer a{color:#fff;text-decoration:none}footer a:hover{color:#FDD835;text-decoration:underline}
+footer .fbar{border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#9aa3dd}footer .fbar .in{padding:14px 0}
+@media(max-width:900px){footer .fgrid{grid-template-columns:1fr 1fr;padding:36px 20px 28px}footer .fbar .in{padding:14px 20px}}
+@media(max-width:520px){footer .fgrid{grid-template-columns:1fr}}
