@@ -166,3 +166,15 @@ header .logo img{width:36px!important;height:36px!important}
 /* green contact button */
 .cfab summary{background:linear-gradient(135deg,#25D366,#0BA360);box-shadow:0 8px 24px rgba(11,163,96,.45)}
 .cfab summary::before{border-color:#7CFFB2}.cfab summary::after{border-color:#25D366}
+/* hero CTAs: primary pulse, secondary shimmer */
+.cta .btn{position:relative;display:inline-block;transition:transform .25s ease,box-shadow .25s ease}
+.cta .btn:not(.alt){isolation:isolate}
+.cta .btn:not(.alt)::before,.cta .btn:not(.alt)::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--yel);opacity:0;pointer-events:none;animation:ctaPulse 3.2s ease-out infinite;z-index:-1}
+.cta .btn:not(.alt)::after{animation-delay:1.6s}
+@keyframes ctaPulse{0%{opacity:.75;transform:scale(1)}100%{opacity:0;transform:scale(1.18,1.45)}}
+.cta .btn:not(.alt):hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(253,216,53,.35)}
+.cta .btn.alt{overflow:hidden}
+.cta .btn.alt::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:ctaShine 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes ctaShine{0%,70%{left:-60%}100%{left:130%}}
+.cta .btn.alt:hover{transform:scale(1.05);background:rgba(255,255,255,.08)}
+@media(prefers-reduced-motion:reduce){.cta .btn::before,.cta .btn::after{animation:none!important;opacity:0!important}}
