@@ -103,3 +103,23 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#FDD835;text-decor
 footer .fbar{border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#9aa3dd}footer .fbar .in{padding:14px 0}
 @media(max-width:900px){footer .fgrid{grid-template-columns:1fr 1fr;padding:36px 20px 28px}footer .fbar .in{padding:14px 20px}}
 @media(max-width:520px){footer .fgrid{grid-template-columns:1fr}}
+/* map cover */
+.hbg{container-type:size;transform-origin:62% 50%}
+.mwrap{position:absolute;top:50%;left:50%;width:max(100cqw,177.78cqh);aspect-ratio:16/9;transform:translate(-50%,-50%)}
+.hbg .mwrap img,.hbg .mwrap canvas,.hbg .routes{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hbg .routes{z-index:2;pointer-events:none}
+.routes .rl{font:700 26px/1 system-ui,sans-serif;fill:#fff;paint-order:stroke;stroke:#0b1240;stroke-width:6px;letter-spacing:.02em}
+.hx{background:#070b2e}
+.hsh{background:linear-gradient(90deg,rgba(7,11,46,.92) 0%,rgba(9,14,60,.72) 36%,rgba(9,14,60,.1) 62%,rgba(0,0,0,0) 100%)}
+header{background:linear-gradient(90deg,#070b2e,#121a5c 55%,#1A237E)}
+footer{background:linear-gradient(180deg,rgba(11,18,64,.84),rgba(7,11,46,.94)),url(../assets/img/hero-map.webp) center 35%/cover}
+@media(max-width:860px){.mwrap{top:0;width:160cqh;transform:translate(-77%,-16%)}.hsh{background:linear-gradient(0deg,rgba(7,11,46,.96) 0%,rgba(9,14,60,.8) 48%,rgba(9,14,60,.1) 78%,transparent 100%)}.hxin{padding-top:350px}}
+.routes .ctl{font:600 22px/1 system-ui,sans-serif;fill:#c9d3ff;fill-opacity:.85;letter-spacing:0;paint-order:stroke;stroke:#0b1240;stroke-width:5px;stroke-opacity:.8}
+@media(max-width:860px){.routes .ctl{font-size:26px}}
+html[lang=en] .routes .ctl{letter-spacing:.16em}
+.routes .rc{font:600 19px/1 system-ui,sans-serif;fill:#FDD835;paint-order:stroke;stroke:#0b1240;stroke-width:5px}
+.routes .lm{filter:drop-shadow(0 0 6px rgba(253,216,53,.45))}
+.routes .rt{font:700 18px/1 system-ui,sans-serif;fill:#FB8C00;paint-order:stroke;stroke:#0b1240;stroke-width:5px}
+header::after{display:none}
+.logo .pm{color:#FDD835;font-weight:800;letter-spacing:.04em;text-shadow:0 0 12px rgba(253,216,53,.45)}
+footer .logo .pm{color:#FDD835}
