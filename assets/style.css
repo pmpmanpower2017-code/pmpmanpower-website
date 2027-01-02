@@ -595,3 +595,9 @@ button.globe{border:0;padding:0;cursor:pointer;font:inherit}
 /* photoreal rotating Earth */
 .globe{background:url(../assets/img/earth-tex.webp) -114cqw 50%/auto 100% repeat-x,#0b3d91!important;box-shadow:0 0 50px rgba(110,170,255,.55),0 0 0 2px rgba(150,200,255,.25)!important}
 .globe i{background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.22),transparent 38%),radial-gradient(circle at 70% 50%,transparent 38%,rgba(0,0,15,.55) 75%,rgba(0,0,10,.85) 100%),radial-gradient(circle at 50% 50%,transparent 62%,rgba(120,180,255,.35) 70%,transparent 72%)!important}
+
+/* v7 country pins: small, click to expand */
+.routes .lm{transform-box:fill-box;transform-origin:center;transform:scale(.42);transition:transform .35s cubic-bezier(.3,1.4,.5,1),opacity .3s;pointer-events:auto;cursor:zoom-in}
+.routes .lm:hover{transform:scale(.52)}
+.routes .lm.open{transform:scale(1);cursor:zoom-out;opacity:1!important}
+.hbg.space .routes .lm{pointer-events:none}
