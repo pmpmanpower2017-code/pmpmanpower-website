@@ -699,3 +699,4 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .cfab summary span{display:none!important}
 .cfab summary{width:58px!important;height:58px!important;padding:0!important;justify-content:center;border-radius:50%!important}
 .cfab li i{flex:none;aspect-ratio:1}
+.cfab li span{display:none!important}
