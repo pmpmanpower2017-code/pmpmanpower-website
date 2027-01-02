@@ -463,3 +463,12 @@ footer .fbar .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:w
  .hxin{padding-top:200px!important;padding-bottom:28px}
  .hx{min-height:560px}
 }
+/* mobile hero: map on top, text below (no overlap) */
+@media(max-width:860px){
+ .hx{display:block;min-height:0!important}
+ .hbg{position:relative;inset:auto;height:310px;animation:none;overflow:hidden}
+ .hbg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,#070b2e);z-index:3}
+ .hbg .mwrap{width:1150px;top:-104px;left:calc(50% - 875px);transform:none}
+ .hsh{display:none}
+ .hxin{padding:6px 20px 34px!important}
+}
