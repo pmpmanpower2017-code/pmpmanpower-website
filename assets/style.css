@@ -735,3 +735,6 @@ dd .skl{width:70%;margin-top:4px}
 
 .fg label.fchk{display:flex;flex-direction:row;gap:10px;align-items:flex-start;background:#F4F6FF;border:1px solid #dfe3f5;border-radius:12px;padding:12px 14px;cursor:pointer}.fg label.fchk input{width:20px;height:20px;margin-top:2px;flex:0 0 auto}.fg label.fchk span{font-weight:500;line-height:1.5}
 .fg .fsec{grid-column:1/-1;margin:18px 0 0;padding-top:14px;border-top:2px solid #E8EAF6;color:#1A237E;font-size:18px}.fg .fsec:first-child{margin-top:0;border-top:0;padding-top:0}
+
+/* v22: warp rays removed (CEO 2 Jan 2027) */
+.hbg~.hsh::before{display:none!important;animation:none!important}
