@@ -711,3 +711,10 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .gcn{color:#fff;font-size:15px;margin:6px 0 0;opacity:.92}
 .gstrip>div{flex:1 1 100%}.gstrip span{max-width:none}
 .gstrip a.more.gsm{display:inline-block;background:#FDD835!important;color:#111858!important;-webkit-text-fill-color:#111858;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0}
+.cmap{background:#f4f6ff}.cmg{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;align-items:stretch}
+.cmf{border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(26,35,126,.18);min-height:360px;border:4px solid #fff}
+.cmf iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+.cmc{background:#fff;border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(26,35,126,.1);border-top:5px solid #FDD835}
+.cmc h2{margin:.3em 0}.cmc dl{margin:14px 0}.cmc dt{font-weight:700;color:#1A237E;margin-top:10px}.cmc dd{margin:2px 0 0;color:#444}
+.cmb{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+@media(max-width:860px){.cmg{grid-template-columns:1fr}.cmf,.cmf iframe{min-height:300px}}
