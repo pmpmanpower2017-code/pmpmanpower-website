@@ -700,3 +700,5 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .cfab summary{width:58px!important;height:58px!important;padding:0!important;justify-content:center;border-radius:50%!important}
 .cfab li i{flex:none;aspect-ratio:1}
 .cfab li span{display:none!important}
+
+/* v16 */.gfoot .gcta,.gfoot a.btn.gcta{background:#FDD835!important;color:#111858!important;opacity:1!important;-webkit-text-fill-color:#111858}
