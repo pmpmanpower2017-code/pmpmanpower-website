@@ -634,8 +634,8 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 
 .thome .tlg{margin-top:22px}.tlall{text-align:center;margin-top:24px}
 /* v9 header: 8 menu items */
-@media(min-width:1241px) and (max-width:1760px){nav a{font-size:14px;padding:8px 7px}header .wm small{display:none}}
-@media(min-width:861px) and (max-width:1240px){
+@media(min-width:1501px){nav a{font-size:14px;padding:8px 7px}header .wm small{display:none}}
+@media(min-width:861px) and (max-width:1500px){
  header .in{flex-wrap:wrap}
  .mnu{display:flex;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;width:44px;height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.1);cursor:pointer;padding:0 11px}
  .mnu span{display:block;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
@@ -649,3 +649,8 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 /* v9 cover light sweep: restored, brighter, also on phones */
 .hsh::after{background:linear-gradient(100deg,transparent,rgba(255,236,170,.30),transparent)!important;z-index:4}
 @media(max-width:860px){.hsh{display:block!important;background:none!important;z-index:3}}
+/* v10 Job Order board */
+.tlks.fl{background:#757575}
+.jokp{aspect-ratio:16/10}.jokp img{width:100%;height:100%;object-fit:cover}
+.jhome{background:#f6f8ff}
+@media(min-width:1501px){header>.in,header .in{max-width:none!important;padding-left:28px!important;padding-right:28px!important}nav a{white-space:nowrap}}
