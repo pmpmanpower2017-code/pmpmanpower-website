@@ -680,3 +680,8 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 @keyframes warp{0%{opacity:0;transform:scale(.6)}25%{opacity:.9}100%{opacity:0;transform:scale(1.8)}}
 @media(prefers-reduced-motion:reduce){.hbg.warp~.hsh::before{animation:none}}
 .dck.doc.land .dckp{aspect-ratio:4/3}.dck.doc .dckp img{object-fit:contain;background:#fff}
+
+/* v13 smooth zoom: keep ken-burns frame instead of snapping */
+.hbg.zoomed{animation-play-state:paused!important}
+@media(min-width:861px){.hbg.zoomed{animation:kb 24s ease-in-out infinite alternate!important;animation-play-state:paused!important}}
+.hbg.tour .mwrap,.hbg.tour .galaxy,.hbg.tour .solar,.hbg.tour .globe,.hbg.tour .gmoon{will-change:transform,opacity;backface-visibility:hidden}
