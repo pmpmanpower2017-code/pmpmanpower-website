@@ -631,3 +631,18 @@ button.globe{border:0;padding:0;cursor:pointer;font:inherit}
 button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .tlkg.a-couple{background:#fdecea;color:#b71c1c}.tlkg.a-family{background:#fff3e0;color:#e65100}.tlkg.a-group{background:#e8f5e9;color:#1b5e20}
 .tlgr{margin:-6px 0 16px;font-weight:700;color:#1A237E}
+
+.thome .tlg{margin-top:22px}.tlall{text-align:center;margin-top:24px}
+/* v9 header: 8 menu items */
+@media(min-width:1241px) and (max-width:1760px){nav a{font-size:14px;padding:8px 7px}header .wm small{display:none}}
+@media(min-width:861px) and (max-width:1240px){
+ header .in{flex-wrap:wrap}
+ .mnu{display:flex;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;width:44px;height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.1);cursor:pointer;padding:0 11px}
+ .mnu span{display:block;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
+ header.open .mnu span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .mnu span:nth-child(2){opacity:0}header.open .mnu span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ header nav{display:none;order:5;width:100%;flex-direction:column;gap:2px;margin:6px 0 4px}
+ header.open nav{display:flex}
+ header nav a{padding:12px 10px;font-size:16px;white-space:normal}
+ header .lang{order:3;margin-left:auto}.mnu{order:4;margin-left:10px!important}
+}
+.hsh::after{display:none!important;animation:none!important}
