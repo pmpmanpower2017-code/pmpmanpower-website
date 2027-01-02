@@ -205,3 +205,9 @@ header .logo img{width:36px!important;height:36px!important}
 .b-line{background:#06C755}.b-wa{background:#25D366}.b-tg{background:#229ED9}.b-em{background:var(--blue)}
 @media(max-width:620px){.fg{grid-template-columns:1fr}.fbtn{grid-template-columns:1fr 1fr}}
 #form{scroll-margin-top:72px}
+/* proof numbers */
+.stx.band{padding-block:clamp(28px,4vw,48px);background:#fff}
+.stx ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.stx li{border-left:5px solid var(--yel);background:var(--soft);border-radius:12px;padding:18px 22px;display:flex;flex-direction:column;gap:6px}
+.stx b{font-size:clamp(28px,3.4vw,40px);line-height:1.1;color:var(--deep);font-weight:800}
+.stx span{color:#4a4f73;font-size:15px}
