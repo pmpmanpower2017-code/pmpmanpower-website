@@ -669,11 +669,11 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .dckby{font-size:13px;color:#555;margin:0}.dckd{font-size:13px;margin:6px 0 0;color:#333}
 @media(max-width:600px){.dcg{grid-template-columns:repeat(2,1fr);gap:10px}.dckb{padding:10px 12px 12px}.dckb h3{font-size:14px}.dcke small{font-size:11px}.dcke span{font-size:26px}}
 /* v12 cinematic world tour: zoom out to galaxy, then dive back in to the map, looping */
-.hbg.tour .mwrap{transition:transform 2.2s cubic-bezier(.65,0,.35,1),opacity 1.4s!important}
-.hbg.tour .galaxy{transition:opacity 1.6s,transform 2.6s cubic-bezier(.65,0,.35,1)!important}
-.hbg.tour .solar{transition:opacity 1.3s,transform 2.2s cubic-bezier(.65,0,.35,1)!important}
-.hbg.tour .globe{transition:opacity 1.2s,transform 2s cubic-bezier(.65,0,.35,1)!important}
-.hbg.tour.l-galaxy .galaxy{animation:gxdrift 3.6s ease-in-out forwards!important}
+.hbg.tour .mwrap{transition:transform 1.8s cubic-bezier(.65,0,.35,1),opacity 1.4s!important}
+.hbg.tour .galaxy{transition:opacity 1.6s,transform 1.8s cubic-bezier(.65,0,.35,1)!important}
+.hbg.tour .solar{transition:opacity 1.6s,transform 1.8s cubic-bezier(.65,0,.35,1)!important}
+.hbg.tour .globe{transition:opacity 1.6s,transform 1.8s cubic-bezier(.65,0,.35,1)!important}
+.hbg.tour.l-galaxy .galaxy{animation:gxdrift 3s ease-in-out forwards!important}
 @keyframes gxdrift{from{transform:translate(-50%,-50%) scale(1.5)}to{transform:translate(-50%,-50%) scale(1.62)}}
 .hbg~.hsh::before{content:"";position:absolute;inset:-10%;z-index:6;pointer-events:none;opacity:0;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,0) 0 3deg,rgba(200,220,255,.35) 3.4deg,rgba(255,255,255,0) 4deg 9deg);-webkit-mask:radial-gradient(circle,transparent 18%,#000 60%);mask:radial-gradient(circle,transparent 18%,#000 60%)}
 .hbg.warp~.hsh::before{animation:warp 1.6s ease-out}
