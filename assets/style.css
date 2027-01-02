@@ -690,3 +690,12 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .pppic,.wkpic{max-width:100%}
 .cfab ul li a i{display:grid;place-items:center;color:#fff;font-size:0}
 .cfab ul li a i svg{width:60%;height:60%;fill:#fff;display:block}
+/* v15 chat popup: logos only */
+.cfab ul{min-width:0;padding:0;background:none;box-shadow:none;display:flex;flex-direction:column;align-items:center;gap:12px;right:3px;bottom:72px}
+.cfab li a{padding:0;border-radius:50%}
+.cfab li a:hover{background:none;transform:scale(1.08)}
+.cfab li a{transition:transform .15s}
+.cfab ul li a i{width:52px;height:52px;box-shadow:0 6px 16px rgba(0,0,0,.3);border:2px solid #fff}
+.cfab summary span{display:none!important}
+.cfab summary{width:58px!important;height:58px!important;padding:0!important;justify-content:center;border-radius:50%!important}
+.cfab li i{flex:none;aspect-ratio:1}
