@@ -647,7 +647,8 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 }
 
 /* v9 cover light sweep: restored, brighter, also on phones */
-.hsh::after{background:linear-gradient(100deg,transparent,rgba(255,236,170,.30),transparent)!important;z-index:4}
+.hsh::after{background:linear-gradient(100deg,transparent,rgba(255,236,170,.5),rgba(255,255,255,.35),rgba(255,236,170,.5),transparent)!important;width:38%!important;z-index:4;animation:sw 6s ease-in-out .8s infinite!important}
+@media(prefers-reduced-motion:reduce){.hsh::after{animation:sw 6s ease-in-out .8s infinite!important}}
 @media(max-width:860px){.hsh{display:block!important;background:none!important;z-index:3}}
 /* v10 Job Order board */
 .tlks.fl{background:#757575}
