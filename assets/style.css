@@ -257,7 +257,7 @@ header .logo img{width:36px!important;height:36px!important}
 /* Demand Order -> matched workers */
 .dmx{position:relative;overflow:hidden;background:linear-gradient(180deg,#111858,#1A237E);color:#fff}
 .dmbg{position:absolute;inset:0;pointer-events:none}
-.dmbg img{width:100%;height:100%;object-fit:cover;opacity:.09;filter:saturate(.4)}
+.dmbg img{width:100%;height:100%;object-fit:cover;opacity:.12;filter:saturate(.4)}
 .dmbg span{position:absolute;right:12px;bottom:10px;font-size:11px;color:rgba(255,255,255,.55)}
 .dmx .in{position:relative}
 .dmt{max-width:760px}.dmt h2{color:#fff}.dmt p{color:#dfe3ff}.dmt .more{color:#FDD835}
