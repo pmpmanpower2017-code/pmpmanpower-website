@@ -592,3 +592,6 @@ button.globe{border:0;padding:0;cursor:pointer;font:inherit}
 .mz.touring .mzw{animation:tourp 1s ease-in-out infinite}
 @keyframes tourp{50%{box-shadow:0 0 0 5px rgba(253,216,53,.35)}}
 @media(max-width:860px){.p-ju{width:28px!important;height:28px!important}.p-sa{width:40px!important;height:40px!important}.gmoon i{width:26px;height:26px;margin:-13px}}
+/* photoreal rotating Earth */
+.globe{background:url(../assets/img/earth-tex.webp) -114cqw 50%/auto 100% repeat-x,#0b3d91!important;box-shadow:0 0 50px rgba(110,170,255,.55),0 0 0 2px rgba(150,200,255,.25)!important}
+.globe i{background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.22),transparent 38%),radial-gradient(circle at 70% 50%,transparent 38%,rgba(0,0,15,.55) 75%,rgba(0,0,10,.85) 100%),radial-gradient(circle at 50% 50%,transparent 62%,rgba(120,180,255,.35) 70%,transparent 72%)!important}
