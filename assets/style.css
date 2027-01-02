@@ -685,3 +685,8 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .hbg.zoomed{animation-play-state:paused!important}
 @media(min-width:861px){.hbg.zoomed{animation:kb 24s ease-in-out infinite alternate!important;animation-play-state:paused!important}}
 .hbg.tour .mwrap,.hbg.tour .galaxy,.hbg.tour .solar,.hbg.tour .globe,.hbg.tour .gmoon{will-change:transform,opacity;backface-visibility:hidden}
+/* v14 mobile overflow fix + brand chat icons */
+.ppg>*,.wkg>*,.band .in>*{min-width:0}
+.pppic,.wkpic{max-width:100%}
+.cfab ul li a i{display:grid;place-items:center;color:#fff;font-size:0}
+.cfab ul li a i svg{width:60%;height:60%;fill:#fff;display:block}
