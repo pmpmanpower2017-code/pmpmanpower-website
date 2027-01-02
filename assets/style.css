@@ -605,3 +605,29 @@ button.globe{border:0;padding:0;cursor:pointer;font:inherit}
 /* v8 real 3D globe (canvas) */
 .hbg .globe canvas.g3{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;display:block;opacity:1}
 .globe.g3on{background:#020615!important}
+
+/* v9 talent showcase */
+.tal .tlf{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tal .tlf button{border:1.5px solid #1A237E;background:#fff;color:#1A237E;border-radius:999px;padding:8px 16px;font:600 14px/1 inherit;cursor:pointer}
+.tal .tlf button.on{background:#1A237E;color:#fff}
+.tlg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.tlk{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(17,24,88,.08);display:flex;flex-direction:column}
+.tlkp{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,#e8eaf6,#c5cae9)}
+.tlkp img{width:100%;height:100%;object-fit:cover;display:block}
+.tlks{position:absolute;left:12px;top:12px;background:#2e7d32;color:#fff;font:700 12px/1 inherit;padding:6px 10px;border-radius:999px}
+.tlks.tr{background:#FB8C00}
+.tlkb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tlkc{font:700 12px/1 inherit;letter-spacing:.06em;color:#E53935;margin:0}
+.tlkb h3{margin:0;font-size:20px;color:#1A237E}
+.tlkm{margin:0;color:#555;font-size:14px}
+.tlkb dl{margin:6px 0 10px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px}
+.tlkb dt{color:#777}.tlkb dd{margin:0;color:#222}
+.tlkb .btn2{margin-top:auto;text-align:center}
+.tle{background:#fff;border:2px dashed #c5cae9;border-radius:18px;padding:36px 24px;text-align:center}
+.tle p{margin:0 0 10px}.tle .btn{margin-top:8px}
+.tln{margin-top:22px;font-size:13px;color:#666}
+
+.tlkg{align-self:flex-start;border:0;border-radius:8px;padding:5px 9px;font:600 12px/1.3 inherit;background:#eef0fb;color:#1A237E;text-align:left}
+button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
+.tlkg.a-couple{background:#fdecea;color:#b71c1c}.tlkg.a-family{background:#fff3e0;color:#e65100}.tlkg.a-group{background:#e8f5e9;color:#1b5e20}
+.tlgr{margin:-6px 0 16px;font-weight:700;color:#1A237E}
