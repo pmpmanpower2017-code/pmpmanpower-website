@@ -645,4 +645,7 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
  header nav a{padding:12px 10px;font-size:16px;white-space:normal}
  header .lang{order:3;margin-left:auto}.mnu{order:4;margin-left:10px!important}
 }
-.hsh::after{display:none!important;animation:none!important}
+
+/* v9 cover light sweep: restored, brighter, also on phones */
+.hsh::after{background:linear-gradient(100deg,transparent,rgba(255,236,170,.30),transparent)!important;z-index:4}
+@media(max-width:860px){.hsh{display:block!important;background:none!important;z-index:3}}
