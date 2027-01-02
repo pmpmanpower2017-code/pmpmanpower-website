@@ -577,3 +577,18 @@ button.globe{border:0;padding:0;cursor:pointer;font:inherit}
 .hbg.l-solar .orb{pointer-events:none}.hbg.l-solar .pl{pointer-events:auto}
 .hxin,.hsh{pointer-events:none}.hxin .hxt{pointer-events:auto}
 .galaxy .gmark b{display:block!important;position:absolute}.galaxy .gmark small{position:absolute;display:block}
+/* realistic planet images (Flow) */
+.sun{background:url(../assets/img/pl-sun.webp) center/contain no-repeat!important;width:17%!important;box-shadow:0 0 40px 12px rgba(255,140,40,.55),0 0 110px 40px rgba(255,100,20,.25)!important}
+.p-me,.p-ve,.p-ea,.p-ma,.p-ju,.p-sa{background-color:transparent!important;background-position:center!important;background-size:contain!important;background-repeat:no-repeat!important;box-shadow:none!important}
+.p-me{background-image:url(../assets/img/pl-mercury.webp)!important;width:14px;height:14px}
+.p-ve{background-image:url(../assets/img/pl-venus.webp)!important;width:20px;height:20px}
+.p-ea{background-image:url(../assets/img/pl-earth.webp)!important;width:24px;height:24px;filter:drop-shadow(0 0 6px rgba(90,160,255,.8))}
+.p-ma{background-image:url(../assets/img/pl-mars.webp)!important;width:17px;height:17px}
+.p-ju{background-image:url(../assets/img/pl-jupiter.webp)!important;width:42px!important;height:42px!important}
+.p-sa{background-image:url(../assets/img/pl-saturn.webp)!important;width:60px!important;height:60px!important}
+.p-ea .moon,.gmoon i{background:url(../assets/img/pl-moon.webp) center/contain no-repeat!important}
+.p-ea .moon{width:8px;height:8px;margin:-4px}
+.gmoon i{box-shadow:none!important;width:48px;height:48px;margin:-24px}
+.mz.touring .mzw{animation:tourp 1s ease-in-out infinite}
+@keyframes tourp{50%{box-shadow:0 0 0 5px rgba(253,216,53,.35)}}
+@media(max-width:860px){.p-ju{width:28px!important;height:28px!important}.p-sa{width:40px!important;height:40px!important}.gmoon i{width:26px;height:26px;margin:-13px}}
