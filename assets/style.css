@@ -472,3 +472,23 @@ footer .fbar .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:w
  .hsh{display:none}
  .hxin{padding:6px 20px 34px!important}
 }
+/* hero map zoom */
+.mwrap{transform-origin:73% 50%;transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.hbg .mwrap{transform:translate(var(--tx,0px),var(--ty,0px)) translate(-50%,-50%) scale(var(--z,1))}
+@media(min-width:861px){.hbg .mwrap{transform:translate(var(--tx,0px),var(--ty,0px)) translate(-50%,-42%) scale(var(--z,1))}}
+.hbg.zoomed{animation:none}
+.mz{position:absolute;right:max(5vw,16px);bottom:22px;z-index:6;display:flex;gap:6px}
+.mz button{height:38px;min-width:38px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(7,11,46,.6);color:#fff;font-size:20px;font-weight:700;cursor:pointer;backdrop-filter:blur(4px);transition:background .2s,border-color .2s}
+.mz button:hover{background:rgba(26,35,126,.9);border-color:#FDD835}
+.mz .mzw{font-size:13px;padding:0 12px}.mz .mzw.on{background:#FDD835;color:#111858;border-color:#FDD835}
+@media(max-width:860px){.hbg .mwrap{transform:translate(var(--tx,0px),var(--ty,0px)) scale(var(--z,1))}.mz{top:264px;bottom:auto;right:12px}.mz button{height:34px;min-width:34px;font-size:18px}}
+
+/* space view beyond whole world */
+.hbg::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .8s;pointer-events:none;z-index:0;background:
+radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 72%,#fff,transparent),radial-gradient(1.5px 1.5px at 44% 33%,#cfd8ff,transparent),radial-gradient(1px 1px at 61% 84%,#fff,transparent),radial-gradient(2px 2px at 77% 22%,#fff8d6,transparent),radial-gradient(1px 1px at 88% 61%,#fff,transparent),radial-gradient(1px 1px at 6% 52%,#fff,transparent),radial-gradient(1.5px 1.5px at 35% 9%,#fff,transparent),radial-gradient(1px 1px at 53% 58%,#cfd8ff,transparent),radial-gradient(1px 1px at 95% 90%,#fff,transparent),
+radial-gradient(ellipse at 20% 30%,rgba(120,80,200,.35),transparent 45%),radial-gradient(ellipse at 80% 70%,rgba(229,57,53,.18),transparent 45%),#02030f}
+.hbg.space::before{opacity:1}
+.hbg .mwrap{z-index:1;transition:transform .7s cubic-bezier(.4,0,.2,1),clip-path .7s,filter .7s;clip-path:circle(150% at 50% 50%)}
+.hbg.space .mwrap{clip-path:circle(30% at 50% 50%);filter:drop-shadow(0 0 40px rgba(80,140,255,.8))}
+.hbg.space .routes text{opacity:0;transition:opacity .4s}
+.hbg{isolation:isolate}
