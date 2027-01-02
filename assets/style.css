@@ -178,3 +178,10 @@ header .logo img{width:36px!important;height:36px!important}
 @keyframes ctaShine{0%,70%{left:-60%}100%{left:130%}}
 .cta .btn.alt:hover{transform:scale(1.05);background:rgba(255,255,255,.08)}
 @media(prefers-reduced-motion:reduce){.cta .btn::before,.cta .btn::after{animation:none!important;opacity:0!important}}
+/* rotating destination word */
+.rwh{margin:0 0 18px}
+.rw{display:inline-grid;vertical-align:bottom;overflow:hidden;padding-bottom:.08em}
+.rw>b{grid-area:1/1;color:var(--yel);font-weight:inherit;opacity:0;transform:translateY(100%);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.rw>b.on{opacity:1;transform:none}
+.rw>b.out{opacity:0;transform:translateY(-100%)}
+@media(prefers-reduced-motion:reduce){.rw>b{transition:none}}
