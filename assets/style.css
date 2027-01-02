@@ -702,3 +702,12 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .cfab li span{display:none!important}
 
 /* v16 */.gfoot .gcta,.gfoot a.btn.gcta{background:#FDD835!important;color:#111858!important;opacity:1!important;-webkit-text-fill-color:#111858}
+.gcr{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0 10px}
+.gcr>div{background:rgba(255,255,255,.08);border:1px solid rgba(253,216,53,.35);border-radius:14px;padding:16px 18px}
+.gcr i{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#FDD835;align-items:center;justify-content:center;margin-bottom:8px}
+.gcr svg{width:22px;height:22px;fill:none;stroke:#1A237E;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gcr b{display:block;color:#FDD835;font-size:17px;margin-bottom:4px}
+.gcr p{margin:0;color:#e3e6ff;font-size:15px;line-height:1.6}
+.gcn{color:#fff;font-size:15px;margin:6px 0 0;opacity:.92}
+.gstrip>div{flex:1 1 100%}.gstrip span{max-width:none}
+.gstrip a.more.gsm{display:inline-block;background:#FDD835!important;color:#111858!important;-webkit-text-fill-color:#111858;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0}
