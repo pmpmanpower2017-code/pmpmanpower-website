@@ -14,6 +14,6 @@ f.querySelectorAll('.fg label').forEach(function(l){var i=l.querySelector('input
 var m=L.join('\n'),u=encodeURIComponent(m),d=f.dataset;
 if(via=='line'){if(mob)location.href='https://line.me/R/oaMessage/'+encodeURIComponent('@'+d.line)+'/?'+u;else{cp(m);err.textContent=d.cpl;err.classList.add('okm');err.hidden=false;window.open('https://line.me/R/ti/p/'+encodeURIComponent('@'+d.line),'_blank','noopener')}}
 else if(via=='wa')window.open('https://wa.me/'+d.wa+'?text='+u,'_blank','noopener');
-else if(via=='em')location.href='mailto:'+d.em+'?subject='+encodeURIComponent(d.t)+'&body='+u;
+else if(via=='em'){var mt='mailto:'+d.em+'?subject='+encodeURIComponent(d.t)+'&body='+u;if(mob)location.href=mt;else{cp(m);err.textContent=d.cpe+' '+d.em;err.classList.add('okm');err.hidden=false;window.open('https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(d.em)+'&su='+encodeURIComponent(d.t)+'&body='+u,'_blank','noopener')}}
 else{cp(m);err.textContent=d.cp;err.classList.add('okm');err.hidden=false;window.open('https://t.me/'+d.tg,'_blank','noopener')}
 })})})();
