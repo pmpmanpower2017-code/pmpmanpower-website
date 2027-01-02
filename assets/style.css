@@ -415,3 +415,51 @@ footer .fbar .in{display:flex;justify-content:space-between;gap:14px;flex-wrap:w
 .pvx{background:#f4f5fc}.pvu{margin-top:20px;font-size:14px;color:#6a6f93}
 @media(prefers-reduced-motion:reduce){.wkl li,.pps li{opacity:1;transform:none;transition:none}}
 @media(max-width:1240px){.fcta .in{padding-left:20px;padding-right:20px}}
+
+/* ===== unified system (v6) ===== */
+/* section rhythm: soft / white alternating; navy only hero, contact, footer */
+.svx{background:var(--soft);position:relative}.tl{background:#fff;position:relative}.wkx{background:var(--soft)}.ppx{background:#fff}
+.svx::before,.tl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#1A237E,#E53935,#FB8C00,#FDD835)}
+/* one heading pattern */
+.stag{display:inline-block;background:#FFF3C4;color:#7a5a00;font-weight:700;font-size:13px;letter-spacing:.02em;border-radius:20px;padding:4px 12px;margin-bottom:10px}
+.ctx .stag{background:rgba(253,216,53,.16);color:#FDD835}
+.svx h2,.tl h2,.wkh h2,.ppt h2{color:#1A237E}
+/* buttons: primary yellow .btn / secondary outline .btn2 / arrow link .more */
+.btn2,.svbtn{display:inline-block;align-self:flex-start;background:transparent;color:#1A237E;border:2px solid #1A237E;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:9px;transition:background .2s,color .2s,transform .25s}
+.btn2:hover,.svbtn:hover{background:#1A237E;color:#fff;transform:translateY(-2px)}
+.svbtn{padding:9px 16px}
+.more{color:#1A237E;font-weight:700;text-decoration:none;border-bottom:2px solid #FDD835;padding-bottom:2px}
+.more:hover{color:#E53935}
+.ppcall{background:transparent!important;color:#1A237E!important}
+/* one step-number style: navy circle, gold digit */
+.tli em{background:#1A237E;color:#FDD835;border:2px solid #fff}
+.tlo.sc li.lit .tli em,.tlo.on .tli em{background:#1A237E;color:#FDD835;box-shadow:0 0 0 2px #FDD835}
+/* illustration label: tiny and quiet */
+.svi span,.tlpic figcaption span,.wkpic figcaption span,.pppic figcaption span{font-size:10px!important;opacity:.55!important;background:none!important;padding:0!important}
+/* licence + stats merged */
+.stx2{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.stx2 li{background:rgba(255,255,255,.7);border-radius:12px;padding:12px 18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.stx2 b{font-size:clamp(22px,2.4vw,30px);color:var(--deep);font-weight:800;line-height:1.1}.stx2 span{color:#4a4f73;font-size:14px}
+/* industries + other countries inside services */
+.svind{margin-top:34px}.svih{font-weight:700;color:#1A237E;margin:0 0 10px}
+.svind .ind{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.svind .ind li{background:#fff;border-radius:12px;padding:12px 14px;border-left:4px solid #FDD835;box-shadow:0 4px 12px rgba(17,24,88,.06);display:flex;flex-direction:column}
+.svind .ind b{color:#1A237E}.svind .ind span{font-size:13px;color:#5a5f80}
+.gstrip{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(90deg,#1A237E,#283593);color:#fff;border-radius:14px;padding:18px 22px}
+.gstrip b{display:block;color:#FDD835;font-size:18px}.gstrip span{color:#d9ddff;font-size:15px;max-width:720px;display:block}
+/* Demand Order section (employers page): solid navy, no photo */
+.dmx{background:linear-gradient(180deg,#111858,#1A237E)}
+/* mobile hamburger menu */
+.mnu{display:none}
+@media(max-width:860px){
+ header .in{flex-wrap:wrap}
+ .mnu{display:flex;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;width:44px;height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.1);cursor:pointer;padding:0 11px}
+ .mnu span{display:block;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .25s}
+ header.open .mnu span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .mnu span:nth-child(2){opacity:0}header.open .mnu span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ header nav{display:none;order:5;width:100%;flex-direction:column;gap:2px;margin:6px 0 4px}
+ header.open nav{display:flex}
+ header nav a{padding:12px 10px;font-size:16px;white-space:normal}
+ header .lang{order:3;margin-left:auto}.mnu{order:4;margin-left:10px!important}
+ .hxin{padding-top:200px!important;padding-bottom:28px}
+ .hx{min-height:560px}
+}
