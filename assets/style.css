@@ -211,3 +211,25 @@ header .logo img{width:36px!important;height:36px!important}
 .stx li{border-left:5px solid var(--yel);background:var(--soft);border-radius:12px;padding:18px 22px;display:flex;flex-direction:column;gap:6px}
 .stx b{font-size:clamp(26px,3vw,36px);line-height:1.1;color:var(--deep);font-weight:800}
 .stx span{color:#4a4f73;font-size:15px}
+/* service cards */
+.svx{background:var(--soft)}
+.svg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.svk{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(17,24,88,.08);display:flex;flex-direction:column;transition:transform .3s ease,box-shadow .3s ease}
+.svk:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(17,24,88,.16)}
+.svi{position:relative;display:block;aspect-ratio:16/9;overflow:hidden}
+.svi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s ease}
+.svk:hover .svi img{transform:scale(1.07)}
+.svi span{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:2px 8px;border-radius:10px}
+.svb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.svw{align-self:flex-start;background:#FFF3C4;color:#7a5a00;font-size:13px;font-weight:700;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.svb h3{margin:0 0 8px;color:var(--deep);font-size:20px}
+.svb>p{margin:0 0 14px;color:#4a4f73;font-size:15px}
+.svb ol{list-style:none;counter-reset:s;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.svb ol li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;column-gap:10px;align-items:start}
+.svb ol li::before{content:counter(s);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+.svb ol b{font-size:15px;color:var(--ink)}.svb ol small{font-size:13px;color:#5b6085}
+.svtm{margin:auto 0 14px;padding-top:6px;font-size:14px;font-weight:600;color:var(--deep)}
+.svbtn{align-self:flex-start;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:9px;transition:background .2s}
+.svbtn:hover{background:var(--deep)}
+@media(max-width:960px){.svg{grid-template-columns:1fr;max-width:560px;margin-inline:auto}}
+@media(prefers-reduced-motion:reduce){.svk,.svi img{transition:none}}
