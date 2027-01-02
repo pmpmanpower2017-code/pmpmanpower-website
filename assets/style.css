@@ -718,3 +718,17 @@ button.tlkg{cursor:pointer}button.tlkg:hover{filter:brightness(.95)}
 .cmc h2{margin:.3em 0}.cmc dl{margin:14px 0}.cmc dt{font-weight:700;color:#1A237E;margin-top:10px}.cmc dd{margin:2px 0 0;color:#444}
 .cmb{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 @media(max-width:860px){.cmg{grid-template-columns:1fr}.cmf,.cmf iframe{min-height:300px}}
+
+/* v19 skeleton sample cards */
+.skw .skn{background:#FFF8DB;border:1px dashed #E0B400;border-radius:14px;padding:14px 18px;margin:0 0 18px;color:#5b4a00;text-align:center;line-height:1.6}
+.skw .skn b{color:#1A237E}
+.tlk.skel{opacity:.92;pointer-events:none}
+.tlk.skel .tlkp{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#eef0fa 0 14px,#e4e7f5 14px 28px)}
+.skph{color:#7b81a8;font-size:14px;font-weight:600}
+.tlks.sk{background:#FDD835;color:#1A237E}
+.skl{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#e6e8f4 25%,#f3f4fa 50%,#e6e8f4 75%);background-size:200% 100%;animation:skl 1.6s linear infinite;width:80%}
+.tlkb h3 .skl{height:18px;width:65%;margin:4px 0}
+dd .skl{width:70%;margin-top:4px}
+@keyframes skl{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.skl{animation:none}}
+@media(max-width:700px){.skw .tlk.skel:nth-child(n+2){display:none}}
